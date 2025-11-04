@@ -1,0 +1,231 @@
+/* Overall Page */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 20px;
+}
+
+/* Add Button */
+button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Table Styling */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: #3498db;
+  color: white;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background-color: #f1f9ff;
+}
+
+/* Operation Buttons */
+td button {
+  margin: 4px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+/* Edit Button */
+td button:first-child {
+  background-color: #27ae60;
+}
+
+td button:first-child:hover {
+  background-color: #1e8449;
+}
+
+/* Delete Button */
+td button:last-child {
+  background-color: #e74c3c;
+}
+
+td button:last-child:hover {
+  background-color: #c0392b;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  button {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+}
+button:nth-of-type(1) {
+  display: block;
+  margin: 20px auto 10px auto;
+  background-color: #16a085;
+}
+
+button:nth-of-type(1):hover {
+  background-color: #13856e;
+}
+
+
+
+
+
+
+/* ===== Global Reset ===== */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  height: 100%;
+}
+
+/* ===== App Container ===== */
+.app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  transition: background 0.8s ease-in-out;
+  background-size: cover;
+  background-position: center;
+}
+
+/* ===== Background Themes ===== */
+.sunny-bg {
+  background: linear-gradient(to bottom right, #f9d423, #ff4e50);
+}
+
+.cloudy-bg {
+  background: linear-gradient(to bottom right, #b0bec5, #78909c);
+}
+
+.rainy-bg {
+  background: linear-gradient(to bottom right, #4b6cb7, #182848);
+}
+
+.default-bg {
+  background: linear-gradient(to bottom right, #74ebd5, #ACB6E5);
+}
+
+/* ===== Weather Container ===== */
+.weather-container {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 320px;
+}
+
+.weather-container h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #0d6efd;
+}
+
+/* ===== Input & Button ===== */
+.weather-container input {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  width: 60%;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.weather-container input:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13,110,253,0.3);
+}
+
+.weather-container button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 25px;
+  margin-left: 10px;
+  background-color: #0d6efd;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.weather-container button:hover {
+  background-color: #0b5ed7;
+}
+
+/* ===== Weather Info ===== */
+.weather-container h2 {
+  margin-top: 25px;
+  color: #333;
+  font-size: 22px;
+}
+
+.weather-container p {
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* ===== Error Message ===== */
+.error {
+  color: red;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .weather-container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .weather-container input {
+    width: 55%;
+  }
+}
